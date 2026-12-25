@@ -1,42 +1,48 @@
 {
-  "update_id": "2026.10.06-app-v2.0.1",
+  "update_id": "2026.12.25-app-v2.3.1",
   "app_min_version": "1.2.0",
   "app": {
-    "version": "2.0.1",
-    "url": "https://github.com/Arti3479/photo-organizer-update/releases/download/v2.0.1/PhotoOrganizer_v2.0.1.exe",
-    "size": 0,
-    "sha256": "90a106b4c960a4f7e01047f50a474cd4c1fb96d981e65508e9943e7c030682ec",
+    "version": "2.3.1",
+    "url": "https://github.com/Arti3479/photo-organizer-update/releases/download/v2.3.1/PhotoOrganizer_v2.3.1.exe",
+    "size": 39146986,
+    "sha256": "eb8abfdd67cf70a00e6324a5081ef08611ca8ed94a4b6810abd0ffdb1e8be5d2",
     "changes": [
-      "Photo Organizer v2.0.1 정식 릴리스",
+      "Photo Organizer v2.3.1 Windows 정식 릴리스",
+      "LUT Creator 및 사진 관리 기능 개선",
+      "카메라 제조사별 테더링 연동 구조 도입",
+      "Canon EDSDK 기반 원격 촬영 및 라이브 뷰 지원",
+      "Canon EOS R6 Mark III 실기 테스트 및 테더링 안정화",
+      "RAW 및 JPEG 자동 전송과 촬영 사진 미리보기 지원",
+      "RGB 히스토그램 및 촬영 정보 표시 개선",
+      "라이브 우선, 시간 지정 검토 및 최근 사진 유지 기능 추가",
+      "10초 셀프타이머 및 촬영 취소 기능 추가",
+      "카메라 SDK 자동 인식 및 SDK 설정 관리 기능 추가",
+      "테더링 저장 폴더와 디지털 사진 폴더의 독립 관리 및 선택적 연동",
+      "라이브 뷰 및 테더링 UI 렌더링 안정화",
+      "사진 위치 기능은 안정화 및 재개발을 위해 일시 비활성화",
+      "전반적인 프로그램 안정성 및 성능 개선"
+    ]
+  },
+  "app_macos_arm64": {
+    "version": "2.0.1",
+    "arch": "arm64",
+    "url": "https://github.com/Arti3479/photo-organizer-update/releases/download/v2.0.1/PhotoOrganizer_v2.0.1_macOS_arm64_signed.dmg",
+    "size": 40193506,
+    "sha256": "1875c877131d9bc93e23e61f76563251fa5ab3117c7970c5f8c003c9342c0daf",
+    "package_kind": "macos_dmg",
+    "changes": [
+      "Photo Organizer v2.0.1 macOS Apple Silicon 정식 릴리스",
       "사진 위치 기능 및 GPS 메타데이터 관리 개선",
       "사진 위치 목록의 이름 오름차순 정렬 및 대량 로딩 성능 개선",
       "필름·사진 위치 목록 가상화로 스크롤 잔상 및 렌더링 성능 개선",
       "썸네일·GPS·파일 메타데이터 RAM 캐시 및 성능 설정 추가",
       "사진 불러오기 진행창 표시 및 레이아웃 개선",
-      "Python 3.14 환경의 CustomTkinter 마우스휠 호환성 개선",
+      "macOS 트랙패드 및 마우스 스크롤 동작 개선",
+      "지도 확대·축소 및 위치 조회 기능 안정화",
+      "Light·Dark 테마 및 화면 배율 대응 개선",
       "전반적인 안정성 및 UI 성능 개선"
     ]
   },
-  "app_macos_arm64": {
-  "version": "2.0.1",
-  "arch": "arm64",
-  "url": "https://github.com/Arti3479/photo-organizer-update/releases/download/v2.0.1/PhotoOrganizer_v2.0.1_macOS_arm64_signed.dmg",
-"size": 40193506,
-"sha256": "1875c877131d9bc93e23e61f76563251fa5ab3117c7970c5f8c003c9342c0daf",
-  "package_kind": "macos_dmg",
-  "changes": [
-    "Photo Organizer v2.0.1 macOS Apple Silicon 정식 릴리스",
-    "사진 위치 기능 및 GPS 메타데이터 관리 개선",
-    "사진 위치 목록의 이름 오름차순 정렬 및 대량 로딩 성능 개선",
-    "필름·사진 위치 목록 가상화로 스크롤 잔상 및 렌더링 성능 개선",
-    "썸네일·GPS·파일 메타데이터 RAM 캐시 및 성능 설정 추가",
-    "사진 불러오기 진행창 표시 및 레이아웃 개선",
-    "macOS 트랙패드 및 마우스 스크롤 동작 개선",
-    "지도 확대·축소 및 위치 조회 기능 안정화",
-    "Light·Dark 테마 및 화면 배율 대응 개선",
-    "전반적인 안정성 및 UI 성능 개선"
-  ]
-},
   "files": [
     {
       "name": "cameras.json",
