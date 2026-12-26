@@ -23,35 +23,33 @@
       "전반적인 프로그램 안정성 및 성능 개선"
     ]
   },
-  "app_macos_arm64": {
-    "version": "2.3.1",
-    "arch": "arm64",
-    "url": "https://github.com/Arti3479/photo-organizer-update/releases/download/v2.3.1/PhotoOrganizer_v2.3.1_macOS_arm64.dmg",
-    "size": 35965027,
-    "sha256": "e1edb0f2acf69d0f6bb7ef0280abb1424e18162f135259f3bf9e85d2cd547683",
-    "package_kind": "macos_dmg",
-    "changes": [
-      "Photo Organizer v2.3.1 macOS Apple Silicon 정식 릴리스",
-      "LUT Creator 및 사진 관리 기능 개선",
-      "카메라 제조사별 테더링 연동 구조 도입",
-      "Canon EDSDK 기반 원격 촬영 및 라이브 뷰 지원",
-      "Canon EOS R6 Mark III 실기 테스트 완료",
-      "macOS 카메라 연결 및 재연결 안정화",
-      "RAW 및 JPEG 자동 전송과 촬영 사진 미리보기 지원",
-      "RGB 히스토그램 및 촬영 정보 표시 개선",
-      "라이브 우선, 시간 지정 검토 및 최근 사진 유지 기능 추가",
-      "10초 셀프타이머 및 촬영 취소 기능 추가",
-      "Canon SDK 자동 탐색 및 SDK 설정 관리 지원",
-      "Canon 테더링 사용 시 별도의 EDSDK 설치 필요",
-      "테더링 저장 폴더와 디지털 사진 폴더의 독립 관리 및 선택적 연동",
-      "촬영 순서에 따른 사진 정렬 및 최신 사진 자동 표시",
-      "macOS 라이브 뷰 및 촬영 사진 렌더링 안정화",
-      "외부 촬영 프로그램 연동 및 폴더 감시 지원",
-      "Apple Silicon 네이티브 빌드 지원",
-      "사진 위치 기능은 안정화 및 재개발을 위해 일시 비활성화",
-      "전반적인 프로그램 안정성 및 성능 개선"
-    ]
-  },
+ "app_macos_arm64": {
+  "version": "2.3.1",
+  "arch": "arm64",
+  "url": "https://github.com/Arti3479/photo-organizer-update/releases/download/v2.3.1/PhotoOrganizer_v2.3.1_macOS_arm64.dmg",
+  "size": 35973483,
+  "sha256": "ab42f46ebf38a2a6a8de378da0e9354299efc8538b4ccee40fb312d2dba4962c",
+  "package_kind": "macos_dmg",
+  "changes": [
+    "Photo Organizer v2.3.1 macOS Apple Silicon 정식 릴리스",
+    "LUT Creator 및 사진 관리 기능 개선",
+    "카메라 제조사별 테더링 연동 구조 도입",
+    "Canon EOS R6 Mark III 실기 테스트 완료",
+    "Canon SDK 자동 탐색 및 카메라 재연결 안정화",
+    "라이브 뷰 및 원격 촬영 지원",
+    "RAW 및 JPEG 자동 전송 지원",
+    "RGB 히스토그램 및 촬영 정보 표시 개선",
+    "라이브 우선 및 시간 지정 검토 기능 지원",
+    "10초 셀프타이머 지원",
+    "테더링 저장 폴더 및 디지털 사진 폴더 독립 관리",
+    "촬영 순서 정렬 및 최신 사진 자동 표시",
+    "외부 촬영 프로그램 연동 및 폴더 감시 지원",
+    "macOS 이미지 렌더링 안정화",
+    "자동 업데이트 처리 및 SSL 인증서 문제 개선",
+    "사진 위치 기능은 추후 재업데이트 예정",
+    "전반적인 프로그램 안정성 개선"
+  ]
+},
   "files": [
     {
       "name": "cameras.json",
